@@ -1,0 +1,16 @@
+{
+  "name": "humsync",
+  "version": "0.1.0",
+  "description": "Instant Audio-to-VST Sync Ecosystem — hum on mobile, get autotuned audio + MIDI in your DAW",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "verify": "node scripts/verify-supabase.mjs",
+    "verify:db": "node scripts/verify-supabase.mjs --db-only",
+    "verify:storage": "node scripts/verify-supabase.mjs --storage-only"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.0",
+    "dotenv": "^16.4.0"
+  }
+}
